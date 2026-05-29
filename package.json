@@ -1,13 +1,17 @@
 {
   "name": "react-vite-github-demo2",
+  "homepage": "https://salunkeharsh966-coder.github.io/react-vite-apps2",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "react": "^19.2.6",
